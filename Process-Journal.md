@@ -1,0 +1,3 @@
+<h1>Process Journal</h1>
+<h2>4.22.2020</h2>
+<p>Having played through some levels and really experienced the game, I felt a castle level would be an amazing feeling. The base idea was the center floor being a location where players enter in, then return to in order to fight the boss upstairs. As soon as the players enter, the first thing they will see is where they need to be, behind the locked door. </p>

@@ -1,0 +1,2 @@
+<h1>Manifesto</h1>
+<p>Throne Room, as the name implies, is a single player map based around reaching the throne room. As a castle would have, the level features a large open foyer, with two staircases blocked behind a door requiring a silver key, which lead upstairs to the throne room. The basement is where the held would live within the castle, and as such the quarters are tight and claustrophobic, but rich with loot to keep players alive and moving.</p>

@@ -13,4 +13,6 @@
 <img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(187).png">
 <h2>5.6.2020</h2>
 <p>Upon working on the map more, I found that the bottom area to the right having lava felt very out of place, so instead I flooded both sides of the lower level, making platforming area less dangerous and more rewarding for players to explore. Upon testing the boss, I found it to be too difficult without any cover so I added more scenery in the throne room for cover.<p>
-<img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(195).png">
+<img sr/c="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(195).png">
+<h2>5.12.2020</h2>
+<p>With some playtesting, I found that adding a few enemies on the basement path to the right will help make the map feel more populated. I finally textured the map, finalizing it in the state it is in.</p>

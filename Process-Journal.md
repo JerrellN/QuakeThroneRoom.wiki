@@ -16,3 +16,9 @@
 <img sr/c="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(195).png">
 <h2>5.12.2020</h2>
 <p>With some playtesting, I found that adding a few enemies on the basement path to the right will help make the map feel more populated. I finally textured the map, finalizing it in the state it is in.</p>
+<img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(206).png">
+<br>
+<p>Front View of Map</p>
+<img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(207).png">
+<br>
+<p>Foyer Room</p>

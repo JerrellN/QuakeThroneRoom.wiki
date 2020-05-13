@@ -22,3 +22,18 @@
 <img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(207).png">
 <br>
 <p>Foyer Room</p>
+<img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(208).png">
+<br>
+<p>Basement right side</p>
+<img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(210).png">
+<br>
+<p>Basement left side</p>
+<img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(206).png">
+<br>
+<p>Room before boss room</p>
+<img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(206).png">
+<br>
+<p>Throne Room</p>
+<img src="https://github.com/JerrellN/QuakeThroneRoom/blob/master/images/Screenshot%20(206).png">
+<br>
+<p>Secret Room</p>
